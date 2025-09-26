@@ -1,0 +1,13 @@
+The Code utilize two analysis passes provided by llvm i.e.
+1.Loop Info : Iterating the Loops
+2.Sclar Evolution :getting the bound
+Have also used the recursion code from the ppt to find the number of basic blocks we have used the saem flo 
+
+Changes Done
+update the compare instruction from i<10 to i>=0
+udated the induction variable value from initial to final 
+update the step funciton from increment to decrement depents on the  ba
+Replace the uses of induction varible with the appropriate transformation s
+such that the itration space remaings similar	
+
+Cases with specific values can exceed the array indices but can be handled by if else conditions easily  
